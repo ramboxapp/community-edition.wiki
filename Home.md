@@ -5,3 +5,7 @@ Welcome to the Rambox wiki!
 [[GETTING STARTED]]
 
 [[TODO]]
+
+# How To
+
+[[Add a Custom Service]]
