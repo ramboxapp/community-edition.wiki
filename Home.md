@@ -6,6 +6,10 @@ Welcome to the Rambox wiki!
 
 [[TODO]]
 
+# Installation
+
+[[Install on Linux]]
+
 # How To
 
 [[Add a Custom Service]]
