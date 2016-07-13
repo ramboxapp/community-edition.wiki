@@ -13,3 +13,7 @@ Welcome to the Rambox wiki!
 # How To
 
 [[Add a Custom Service]]
+
+# About Services
+
+[[Skype]]
