@@ -6,6 +6,8 @@ Welcome to the Rambox wiki!
 
 [[TODO]]
 
+[[DEPLOYMENT]]
+
 # Installation
 
 [[Install on Linux]]
