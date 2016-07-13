@@ -1,8 +1,5 @@
 ## 0.3.0
 > Electron v1.2.5
-> Windows 32 and 64 bit
-> OSX 64 bit
-> Linux 32 and 64 bit
 
 ###### CHANGELOG
 
@@ -22,9 +19,6 @@
 
 ## 0.2.4
 > Electron v1.2.4
-> Windows 32 and 64 bit
-> OSX 64 bit
-> Linux 32 and 64 bit
 
 ###### CHANGELOG
 
@@ -40,9 +34,6 @@
 
 ## 0.2.3
 > Electron v1.2.4
-> Windows 32 and 64 bit
-> OSX 64 bit
-> Linux 32 and 64 bit
 
 ###### CHANGELOG
 
@@ -52,9 +43,6 @@
 
 ## 0.2.2
 > Electron v1.2.2
-> Windows 32 and 64 bit
-> OSX 64 bit
-> Linux 32 and 64 bit
 
 ###### CHANGELOG
 
@@ -63,9 +51,6 @@
 
 ## 0.2.1
 > Electron v1.1.1
-> Windows 32 and 64 bit
-> OSX 64 bit
-> Linux 32 and 64 bit
 
 ###### CHANGELOG
 
@@ -74,9 +59,6 @@
 
 ## 0.2.0
 > Electron v1.1.0
-> Windows 32 and 64 bit
-> OSX 64 bit
-> Linux 32 and 64 bit
 
 ###### CHANGELOG
 
@@ -92,7 +74,7 @@
 - Improvements in UI and functionality.
 
 ## 0.1.0
+> Electron v0.37.8
+
 First release for this awesome app.
 
-> Electron v0.37.8
-> Windows
