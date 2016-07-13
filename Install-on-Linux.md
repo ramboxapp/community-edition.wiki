@@ -1,4 +1,4 @@
 1. Go to www.rambox.pro and download zip file for Linux.
-2. Unzip downloaded file.
+2. Unzip downloaded file. Be sure to extract all the files inside a new folder called **Rambox** for example.
 3. In a Terminal, type: `chmod +x Rambox`.
 4. Last, in the same Terminal type: `./Rambox`.
