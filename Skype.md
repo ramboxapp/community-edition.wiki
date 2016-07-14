@@ -38,4 +38,10 @@ I'm currently looking at options to get around this but seems to be a restrictio
 - [ ] Windows to Web Skype requires plugin
 - [ ] Android to Web Skype requires plugin
 
-Credit for testing [HERE](https://github.com/stanfieldr/ghetto-skype/issues/10)
+[Credits](https://github.com/stanfieldr/ghetto-skype/issues/10)
+
+# Files
+
+When you click on a sent file, it will open a new tab in your default browser and maybe will show a text saying **Unauthenticated**.
+
+This is a session problem. For now, you can start a Skype session in your default browser by going to web.skype.com (click on remember checkbox) and wait until loads Skype for Web, then close it.
