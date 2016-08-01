@@ -14,6 +14,8 @@ Welcome to the Rambox wiki!
 
 # How To
 
+[[Inject JavaScript Code]]
+
 [[Add a Custom Service]]
 
 # About Services
