@@ -1,6 +1,6 @@
 # Functionality
 
-Video calls do not work and for calls you have to initiate it (you can't answer a call, you have to call first). If they call you, it wants you to install plugin.
+Video calls do not work and for audio calls you have to initiate it (you can't answer a call, you have to call first). If they call you, it wants you to install a plugin. This is a Skype behavior, can't do anything.
 
 I'm currently looking at options to get around this but seems to be a restriction from Skype Web App.
 
@@ -40,8 +40,9 @@ I'm currently looking at options to get around this but seems to be a restrictio
 
 [Credits](https://github.com/stanfieldr/ghetto-skype/issues/10)
 
-# Files
+# Links
 
-When you click on a sent file, it will open a new tab in your default browser and maybe will show a text saying **Unauthenticated**.
+To make links work, you have to do one to this options:
 
-This is a session problem. For now, you can start a Skype session in your default browser by going to web.skype.com (click on remember checkbox) and wait until loads Skype for Web, then close it.
+* Disable **Web link Preview** in the Settings of Skype.
+* Right click in the _preview-link_ and select "Open" from the context menu.
