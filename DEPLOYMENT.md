@@ -17,7 +17,7 @@ These are the steps to deploy a new version of Rambox here.
 
 ```powershell
 git tag -a 0.4.2 -m " "
-git push --tags
+git push origin --tags
 ```
 
 ### Extras
