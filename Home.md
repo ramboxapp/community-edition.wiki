@@ -6,8 +6,6 @@ Welcome to the Rambox wiki!
 
 [[TODO]]
 
-[[DEPLOYMENT]]
-
 # Installation
 
 [[Install on Linux]]
@@ -21,3 +19,9 @@ Welcome to the Rambox wiki!
 # About Services
 
 [[Skype]]
+
+# Personal Notes
+
+[[DEPLOYMENT]]
+
+[[Merge-a-conflict-PR]]
