@@ -24,4 +24,4 @@ Welcome to the Rambox wiki!
 
 [[DEPLOYMENT]]
 
-[[Merge-a-conflict-PR]]
+[[Merge a conflict PR]]
