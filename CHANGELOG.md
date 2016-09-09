@@ -1,3 +1,90 @@
+## 0.4.2
+> Electron v1.3.5
+
+###### CHANGELOG
+
+- Master Password to block opening Rambox.
+- Proxy.
+- Windows badge in taskbar.
+- White page bug.
+- Improve load speed.
+- Added new services
+   - Zimbra
+   - Hootsuite
+   - Amium
+   - RainLoop
+   - iCloud Mail
+   - IRCCloud
+   - AIM
+   - Kiwi IRC
+   - Ryver
+   - Aol
+   - Yandex Mail
+   - Glip
+- Enable/Disable services.
+- Enhance zooming with shortcuts (<kbd>Ctrl</kbd><kbd>+</kbd>, <kbd>Ctrl</kbd> <kbd>-</kbd> and <kbd>Ctrl</kbd><kbd>MouseWheel</kbd>).
+- Mouse back button support.
+- Added Outlook and Inbox Desktop Notifications.
+- Fixed icon dock size in Mac.
+- Fixed Slack unread badge.
+- Allow popups in WebViews.
+- Added "Show System Tray indicator on unread messages" preference.
+- Open Hangouts attachments.
+- Switch from double click to right click in service tab to open menu.
+- Persistent Dont Disturb.
+- Paste without formatting option in Menu.
+- Fixed focus bug on switching services.
+- Fixed application name in Windows Task Manager.
+- Fixed icon size on Windows Volume Mixer.
+- Fixed Fedora bug on install AppImage.
+- Allow keep session alive in Wire.
+- Added RPM build outputs.
+- Fixed HipChat initial page.
+- Fixed Gmail, Gitter, Telegram, Outlook, Discord, Messenger and Hangouts unread badges.
+- Added [Tooltip.io](https://tooltip.io/) to communicate with users in-app.
+- Fixed bugs and enhance functionalities.
+
+## 0.4.1
+> Electron v1.3.1
+
+###### CHANGELOG
+
+- Fixed links, images and attachments in Skype (read more [here](https://github.com/saenzramiro/rambox/wiki/Skype)).
+- Added new services
+   - Zoho Email
+   - Zoho Chat
+   - Roundcube
+   - Horde
+   - SquirrelMail
+- Fixed Steam Chat badge.
+- Fixed HipChat.
+- Fixed TweetDeck.
+- Fixed Gitter.
+- Edit Services name on grid row by double click.
+- Group services in two groups, left and right.
+- Persistent Lock, on restart app keeps locked.
+- Ask for password twice on Lock to confirm.
+- Added **Offline** feature to each service by double click on the tab.
+- Added **Preferences** menu, to configure Rambox.
+   - Start Minimized.
+   - Auto Hide menu bar.
+   - Show in Taskbar.
+   - Keep Rambox in taskbar when close it.
+   - Start automatically on system startup.
+- Improved Auto Update. Only Windows will have autoupdate, Mac and Linux have to download the new version manually but they will be notice.
+- Added **Check for update...*.
+- Fixed Slack Notifications.
+- Fixed Login bugs.
+- Added the possibility to Inject Custom JS Code to any service. 
+- Fixed code injection.
+- Fixed Linux icon.
+- Fixed Linux tray icon.
+- Added **Trust invalid authority certificates** option for Custom Services, to allow Self Signed Certificates.
+- Allow only single instance for Rambox, preventing have multiples Rambox opened.
+- Added keyboard shortcuts for Don't Disturb (<kbd>F1</kbd>) and Lock (<kbd>F2</kbd>).
+- Added Auth0 SSO Rambox logins for Twitter, Facebook and Github.
+- And more minor bugs!
+
 ## 0.4.0
 > Electron v1.2.6
 
