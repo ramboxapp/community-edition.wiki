@@ -23,7 +23,7 @@
    - Glip
 - Enable/Disable services.
 - Enhance zooming with shortcuts (<kbd>Ctrl</kbd><kbd>+</kbd>, <kbd>Ctrl</kbd> <kbd>-</kbd> and <kbd>Ctrl</kbd><kbd>MouseWheel</kbd>).
-- Mouse back button support.
+- Mouse back button support (only Windows).
 - Added Outlook and Inbox Desktop Notifications.
 - Fixed icon dock size in Mac.
 - Fixed Slack unread badge.
