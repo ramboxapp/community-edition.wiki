@@ -2,12 +2,12 @@
 
 Follow this steps to deploy a new version of Rambox:
 
-1. Once commited all with Github Desktop Client, clean and build the project:
+1. Define Rambox version editing **app/package.json** and **appveyor.yml**.
+2. Once commited all with Github Desktop Client, clean and build the project:
 
  > `npm run sencha:clean`
 
  > `npm run sencha:compile:build`
-2. Define Rambox version editing **app/package.json** and **appveyor.yml**.
 3. Go to the **rambox-build** repo and commit and push changes.
 4. Create a new **Github Release** with the version and publish it as a **Pre-Release**.
 5. AppVeyor and Travis will start building automatically.
