@@ -12,7 +12,7 @@ Follow this steps to deploy a new version of Rambox:
 3. Go to the **rambox-build** repo and commit and push changes.
 4. Create a new **Github Release** with the version and publish it as a **Pre-Release**.
 5. AppVeyor and Travis will start building automatically.
-6. Once finished both CI, edit the Release and define the **Changelog** and save it (still **Pre-Release**).
+6. In the meantime, edit the Release and define the **Changelog** and save it (still **Pre-Release**).
 7. Change the [index.html](https://github.com/saenzramiro/rambox/blob/gh-pages/index.html) of the Website and [README.md](https://github.com/saenzramiro/rambox/blob/master/README.md) to update if is necessary.
 8. Update Wiki if necessary.
 9. Add new version in [Wiki CHANGELOG](https://github.com/saenzramiro/rambox/wiki/CHANGELOG).
