@@ -1,3 +1,43 @@
+## 0.4.3
+> Electron v1.3.5
+
+###### CHANGELOG
+
+- Fixed Login to use Rambox Account synchronization.
+- Improved Master Password window.
+- Fixed bug related to unread count on Enable/Disable services.
+- New Loading Screen.
+- Added Help->Tools menu to clear cache and local storage.
+- Donation via BountySource.
+- Fixed White page bug by disabling Hardware Acceleration in Preferences (Linux).
+- Improve load speed.
+- Added new services
+   - Smooch
+   - Crisp
+   - Flock
+   - Openmailbox
+   - Typetalk
+   - Drift
+   - mmmelon
+   - Cisco Spark
+   - Fleep
+   - Socialcast
+   - Actor
+   - Riot
+   - Pushbullet
+   - Movim
+   - Kaiwa
+- Fixed start minimized bug on macOS.
+- Fixed window size bug on system tray double click.
+- Added shortcuts (<kbd>Ctrl</kbd>+<kbd>PG_UP</kbd> and <kbd>Ctrl</kbd>+<kbd>PG_DOWN</kbd>).
+- Fixed bug on switching services with shortcuts.
+- Improved Firebase synchronization.
+- Added menu (*View->Reload current Service*) and shortcut (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>) to reload current service .
+- Fixed HipChat login and session bug.
+- Fixed Mattermost unread count for group channels.
+- Fixed minor bugs and code enhancements.
+- UI enhancements.
+
 ## 0.4.2
 > Electron v1.3.5
 
