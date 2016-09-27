@@ -1,5 +1,5 @@
-## 0.4.3
-> Electron v1.3.5
+## 0.4.4
+> Electron v1.4.1
 
 ###### CHANGELOG
 
