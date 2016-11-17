@@ -1,3 +1,10 @@
+## 0.4.5
+> Electron v1.4.7
+
+###### CHANGELOG
+
+- Fixed Certification Warning. (#460)
+
 ## 0.4.4
 > Electron v1.4.1
 
