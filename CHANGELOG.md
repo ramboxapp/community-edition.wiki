@@ -1,3 +1,10 @@
+## 0.5.3
+> Electron v1.4.15
+
+###### CHANGELOG
+- Fixed bugs on login in and using Facebook with Auth0.
+- Fixed bug on loading app.
+
 ## 0.5.2
 > Electron v1.4.15
 
