@@ -3,6 +3,7 @@
 
 ###### CHANGELOG
 - Fixed Certification Warning and changed to less intrusive way.
+- Changed synchronization using Auth0 to store user configuration instead of Firebase. User have to backup and restore the configuration manually.
 - Start Hangouts and Slack video/calls inside Rambox.
 - Open Rambox on Notification click.
 - Fixed TweetDeck Two-Factor-Authentication flow.
