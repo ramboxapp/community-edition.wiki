@@ -20,5 +20,5 @@ Follow this steps to deploy a new version of Rambox:
 10. Edit artifacts names for Linux and Windows x64, adding "-x64". Ex: "Rambox-0.4.2-x64.deb".
 11. Publish release in Github.
 11. Go to **Heroku** instance and in Resources tab, disable Dynos and enable it again (if no version detected yet, we have to force it).
-12. Go to **Firebase** and update with the new version to notify users.
+12. Go to [Rambox API](https://github.com/saenzramiro/rambox/tree/gh-pages/api) and update with the new version to notify users.
 13. Publish message in social networks mentioning new services and send emails.
