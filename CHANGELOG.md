@@ -1,3 +1,34 @@
+## 0.5.2
+> Electron v1.4.15
+
+###### CHANGELOG
+- Fixed Certification Warning and changed to less intrusive way.
+- Start Hangouts and Slack video/calls inside Rambox.
+- Open Rambox on Notification click.
+- Fixed TweetDeck Two-Factor-Authentication flow.
+- Added unread code for GroupMe.
+- Fixed constant notifications in Hangouts and Inbox.
+- Saved zoomLevel in service settings to be more stable.
+- Fixed Telegram flapping badge.
+- Added Zyptonite, LinkedIn, The Lounge, Kezmo, Microsoft Teams, Xing and Facebook Workplace.
+- Added clicking the service icon in the Service List to show the service tab.
+- Added Riot Custom Server option.
+- Fixed Google Drive as a Custom Service.
+- Added Unread code to Yandex Mail.
+- Adds an option to control the behavior on closing the main window.
+- Fixed Lock screen vulnerability.
+- Fixed closing window in Linux bug.
+- Fixed KiwiIRC unread code.
+- Added option to include the unread count of each service in the global counter.
+- Added option to avoid displaying unread count for each service.
+- Improved scrolling top tabs.
+- Fixed bug in Linux on Alt+Shift.
+- Fixed autostart Rambox in Mac preventing terminal opening.
+- Fixed Ctrl+Tab cycling.
+- Fixed Preferences save bug.
+- Avoid unread counting muted chats in Telegram and WhatsApp.
+- Fixed minor bugs.
+
 ## 0.4.5
 > Electron v1.4.7
 
