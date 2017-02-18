@@ -5,7 +5,7 @@
 3. Enter a name of the Service to display in the tab.
 4. Enter a URL for the service. Be sure the URL, when you aren't logged, shows a login form or if you are logged, shows the app.
 5. Enter a URL for the Logo of the service to display it in the tab.
-6. In Advanced option, there is an _Unread Code_ field. This field you will use it if the service you are adding is not notifying an activity (new messages, new emails, etc) throw the title of the page (Ex. "(2) Facebook Messenger"). The number 2 means there are 2 messages unread. 
+6. In the Advanced option, there is a Custom Code field. You can paste some code into this field for fixing notification badges, if the service you are adding is not notifying you on any activity (new messages, new emails, etc) through the title of the page (Ex. "(2) Facebook Messenger"). The number 2 means there are 2 messages unread.
 
 Here is an example code that you can start with:
 
