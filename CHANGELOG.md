@@ -1,3 +1,9 @@
+## 0.5.7
+> Electron v1.6.1
+
+###### CHANGELOG
+- Updated to latest Electron version to fix Gmail warning.
+
 ## 0.5.3
 > Electron v1.4.15
 
