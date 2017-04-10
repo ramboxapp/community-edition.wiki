@@ -2,4 +2,5 @@
 
 ***
 
+* [Add a Custom Service](https://github.com/saenzramiro/rambox/wiki/Add-a-Custom-Service)
 * [Inject JavaScript Code](https://github.com/saenzramiro/rambox/wiki/Inject-JavaScript-Code)
