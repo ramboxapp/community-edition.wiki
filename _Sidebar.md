@@ -1,0 +1,1 @@
+![Rambox](https://github.com/saenzramiro/rambox/raw/master/resources/logo/96x96.png)
