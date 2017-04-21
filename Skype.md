@@ -44,5 +44,5 @@ I'm currently looking at options to get around this but seems to be a restrictio
 
 To make links work, you have to do one to this options:
 
-* Disable **Web link Preview** in the Settings of Skype.
+* Enable **Web link Preview** in the Settings of Skype.
 * Right click in the _preview-link_ and select "Open" from the context menu.
