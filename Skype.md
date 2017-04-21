@@ -42,7 +42,9 @@ I'm currently looking at options to get around this but seems to be a restrictio
 
 # Links
 
-To make links work, you have to do one to this options:
+To make links work, you have to follow this steps:
 
 * Enable **Web link Preview** in the Settings of Skype.
 * Right click in the _preview-link_ and select "Open" from the context menu.
+
+Check out [THIS VIDEO](https://www.useloom.com/share/188ae121a70345ea93907627702b2a93) to see it working.
