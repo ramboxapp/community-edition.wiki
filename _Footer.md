@@ -1,0 +1,1 @@
+Please support us with a [DONATION](https://salt.bountysource.com/teams/rambox) to keep Rambox alive.
