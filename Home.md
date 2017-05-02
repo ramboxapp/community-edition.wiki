@@ -20,6 +20,8 @@ Welcome to the Rambox wiki!
 
 [[Skype]]
 
+[[Inbox]]
+
 # Personal Notes
 
 [[DEPLOYMENT]]
