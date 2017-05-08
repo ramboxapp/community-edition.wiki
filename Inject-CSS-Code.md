@@ -1,4 +1,4 @@
-Since version 0.5.8, you can inject CSS code to services. You can use it to optimize default styles, make services full size or for example, turn it to the dark side! 😉 
+Since version 1.0.0, you can inject CSS code to services. You can use it to optimize default styles, make services full size or for example, turn it to the dark side! 😉 
 
 To do it, just go to the Add Window by adding a new service or editing an existing one, and in the **Advanced** section, you will see a textarea to add your CSS.
 
