@@ -16,6 +16,8 @@ Welcome to the Rambox wiki!
 
 [[Add a Custom Service]]
 
+[[Clean Uninstall]]
+
 [[Edit configuration manually]]
 
 # About Services
