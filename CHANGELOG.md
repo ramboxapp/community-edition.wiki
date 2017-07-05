@@ -1,3 +1,14 @@
+## 0.5.10
+> Electron v1.7.4
+
+###### CHANGELOG
+- Removed mmmelon service.
+- Fixed typo in Inbox note.
+- Display current service in the window title.
+- Fixed TweetDeck 2FA bug.
+- Fixed Hangouts constant notifications.
+- Prevent closing Rambox on "no internet connection" to allow the user to configure Proxy.
+
 ## 0.5.9
 > Electron v1.7.1
 
