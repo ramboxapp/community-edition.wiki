@@ -1,3 +1,21 @@
+## 0.5.12
+> Electron v1.7.5
+
+###### CHANGELOG
+- Fixed Slack unread notification.
+- Updated Typetalk, Teamwork and Flowdock logo.
+- Updated Openmailbox URL.
+- Added Google Allo service.
+- New option to disable taskbar flash/bounce dock on new messages.
+- Changed Facebook Pages URL to new inbox.
+- Fixed scaling issue on HiDPI displays (only Windows).
+- Fixed mySMS to prevent login every restart.
+- Fixed Yahoo! Mail block.
+- Improved pinned on the taskbar in Windows.
+- Prevent to flash taskbar when Don't Disturb is ON.
+- Fixed active service name in title.
+- Fixed bug when want to enable Don't Disturb mode and there is a service disabled.
+
 ## 0.5.10
 > Electron v1.7.4
 
