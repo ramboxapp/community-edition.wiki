@@ -1,3 +1,24 @@
+## 0.5.13
+> Electron v1.7.8
+
+###### CHANGELOG
+- Fixed WhatsApp unread notification.
+- Added Slack company icon to the tab.
+- New option in Preferences to set default service to display.
+- Ignore muted channels in Slack for the unread counter.
+- Fixed bug in Preferences related to display and close behaviors.
+- Enable hide menu bar in Linux.
+- Improved tray click in Linux.
+- Improved UI of Rambox Tab.
+- Fixed bug on editing service.
+- Improved Auth0 integration and fixed locales.
+- Improved "check for updates" functionality.
+- Fixed Hangouts modal video calls.
+- Fixed iCloud compose a message.
+- Fixed Flowdock bug on click links.
+- Allow http in https services.
+- Added Google Voice, Sandstorm, Gadu-Gadu, Mail.Ru and Kune.
+
 ## 0.5.12
 > Electron v1.7.5
 
