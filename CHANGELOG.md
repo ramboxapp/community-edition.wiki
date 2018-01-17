@@ -1,3 +1,21 @@
+## 0.5.14
+> Electron v1.7.8
+
+###### CHANGELOG
+- Fixed Microsoft Teams loading problem.
+- Fixed Slack Company Icon when there is no text in the tab.
+- Disabled Untrusted certificates by default in Custom Services for security reasons.
+- Fixed title app unread counter when activating a service with numbers in the name.
+- Improved FastMail, GroupMe, Allo and RainLoop unread counter.
+- Prevent show "Check for update..." from menu when `--without-update` flag is set.
+- Fixed icon app in Linux.
+- Fixed removing disabled service bug.
+- Added unread counter to Intercom.
+- Prevent title blink in ICQ.
+- Added new locales to Rambox (Thank you community!).
+- Added Basic Auth options to Rambox inside Preferences.
+- Added Zulip. 
+
 ## 0.5.13
 > Electron v1.7.8
 
