@@ -6,6 +6,8 @@ Welcome to the Rambox wiki!
 
 [[TODO]]
 
+[[FREE PROXY SERVERS]]
+
 # Installation
 
 [[Install on Linux]]
