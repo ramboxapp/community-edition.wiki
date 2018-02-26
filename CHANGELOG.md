@@ -1,3 +1,12 @@
+## 0.5.15
+> Electron v1.8.2
+
+###### CHANGELOG
+- Fixed WhatsApp unread counter.
+- Improved Internet Connection Checker on boot.
+- Added Stride. 
+- Minor bugs.
+
 ## 0.5.14
 > Electron v1.7.8
 
