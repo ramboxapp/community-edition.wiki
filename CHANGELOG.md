@@ -1,3 +1,9 @@
+## 0.5.16
+> Electron v1.8.3
+
+###### CHANGELOG
+- Fixed Insecure Response in services by updating Electron's version.
+
 ## 0.5.15
 > Electron v1.8.2
 
