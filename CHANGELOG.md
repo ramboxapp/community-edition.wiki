@@ -1,3 +1,21 @@
+## 0.5.17
+> Electron v1.8.4
+
+###### CHANGELOG
+- Added right-click/context menu.
+- Added snap support.
+- Fixed Allo and Google Voice unread code.
+- Fixed Gmail refresh error.
+- Changed VK to mobile view because of a better UI.
+- Added Hangouts Chat and Messenger for Business.
+- Fixed bug on moving tabs.
+- Added Status Bar toggling option in menu tab.
+- Updated The Lounge logo.
+- Changed TeamWork URL template.
+- Hide "Enable HiDPI support" option on non-Windows platforms.
+- Added Donate button to tabbar.
+- Fixed unread tray error.
+
 ## 0.5.16
 > Electron v1.8.3
 
