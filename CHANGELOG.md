@@ -1,4 +1,11 @@
 ## 0.6.3
+> Electron v3.1.4
+
+###### CHANGELOG
+- Updated Electron to accomplish requirements of Slack, Threema and other apps.
+- Fixed Discord unread code.
+
+## 0.6.3
 > Electron v2.0.14
 
 ###### CHANGELOG
