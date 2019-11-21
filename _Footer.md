@@ -1,1 +1,1 @@
-Please support us with a [DONATION](https://rambox.pro/#donate) to keep Rambox alive.
+Please support us with a [DONATION](https://rambox.app/donate.html) to keep Rambox alive.
