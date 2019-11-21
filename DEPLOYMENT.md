@@ -14,9 +14,10 @@ For branch steps:
 7. Go to Travis CI and trigger a manual build with title "X.X.X".
 8. Go to AppVeyor and run a "New build".
 9. In the meantime, edit the Release and define the **Changelog** and save it (still **Draft**).
-7. Change the [README.md](https://github.com/saenzramiro/rambox/blob/master/README.md) to update if is necessary.
-8. Update Wiki if necessary.
-9. Add new version in [Wiki CHANGELOG](https://github.com/saenzramiro/rambox/wiki/CHANGELOG).
-10. Publish release in Github.
-11. Go to [Rambox API](https://github.com/saenzramiro/rambox/tree/gh-pages/api) and update with the new version to notify users.
-12. Publish a message to social networks mentioning new services and send emails or Tooltip.io.
+10. Change the [README.md](https://github.com/saenzramiro/rambox/blob/master/README.md) to update if is necessary.
+11. Update Wiki if necessary.
+12. Add new version in [Wiki CHANGELOG](https://github.com/saenzramiro/rambox/wiki/CHANGELOG).
+13. Publish release in Github.
+14. Go to [Rambox API](https://github.com/saenzramiro/rambox/tree/gh-pages/api) and update with the new version to notify users.
+15. Upload the snap file to the Snap Store.
+16. Publish a message to social networks mentioning new services and send emails or Tooltip.io.
