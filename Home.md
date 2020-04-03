@@ -22,6 +22,8 @@ Welcome to the Rambox wiki!
 
 [[Edit configuration manually]]
 
+[[Backup Rambox CE services]]
+
 # About Services
 
 [[Skype]]
